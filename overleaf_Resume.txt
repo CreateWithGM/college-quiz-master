@@ -1,0 +1,214 @@
+%-------------------------
+% Resume in Latex
+% Author : Abey George
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,12pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\usepackage{multicol}
+\usepackage{graphicx}
+\setlength{\multicolsep}{-3.0pt}
+\setlength{\columnsep}{-1pt}
+\input{glyphtounicode}
+
+\RequirePackage{tikz}
+\RequirePackage{xcolor}
+\RequirePackage{fontawesome}
+\usepackage{tikz}
+\usetikzlibrary{svg.path}
+
+\definecolor{cvblue}{HTML}{0E5484}
+\definecolor{black}{HTML}{130810}
+\definecolor{darkcolor}{HTML}{0F4539}
+\definecolor{cvgreen}{HTML}{3BD80D}
+\definecolor{taggreen}{HTML}{00E278}
+\definecolor{SlateGrey}{HTML}{2E2E2E}
+\definecolor{LightGrey}{HTML}{666666}
+\colorlet{name}{black}
+\colorlet{tagline}{darkcolor}
+\colorlet{heading}{darkcolor}
+\colorlet{headingrule}{cvblue}
+\colorlet{accent}{darkcolor}
+\colorlet{emphasis}{SlateGrey}
+\colorlet{body}{LightGrey}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.19in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{1.4in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item[\textbullet] \small{{#1 \vspace{-2pt}}}
+}
+
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{#2} \\
+      \normalfont\small #3 & \normalfont\small #4 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+
+\newcommand{\resumeProjectHeading}[2]{
+  \item
+    \begin{tabular*}{1.001\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \textbf{\small #2}\\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]} 
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-7pt}}
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+  {\Huge \scshape Devendra Singh} \\[1pt]
+  Jalandhar, Punjab \\[1pt]
+  \small \href{tel:+919305447448}{\faPhone\ +91-9305447448} ~ 
+  \href{mailto:devendras.it.23@nitj.ac.in}{\faEnvelope\ devendras.it.23@nitj.ac.in} ~ 
+  \href{https://linkedin.com/in/devendra-singh-97b147216}{\faLinkedin\ LinkedIn} ~ 
+  \href{https://devs-portfoilio-navy-q0503ciaf.vercel.app}{\faGithub\ Portfolio} ~ 
+  \href{https://github.com/DevS-2004}{\faGithub\ GitHub}
+\end{center}
+
+
+
+
+%-----------EDUCATION-----------
+\section*{Education}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {Dr. B.R. Ambedkar NIT Jalandhar}{2023 -- Present}
+    {B.Tech in Information Technology \textbar{} CGPA: 7.72}{Jalandhar, Punjab}
+
+  \resumeSubheading
+    {St. Xavier's School}{2019 -- 2021}
+    {Senior Secondary Education \textbar{} CBSE \textbar{} 86\%}{Ballia, UP}
+
+  \resumeSubheading
+    {Toolika Public School}{2017 -- 2019}
+    {Secondary Education \textbar{} CBSE \textbar{} 87.8\%}{Ghazipur, UP}
+\resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{PROJECTS}
+\vspace{-5pt}
+\resumeSubHeadingListStart
+  \resumeProjectHeading
+    {\href{https://blog-devs-navy.vercel.app}{\textbf{\large{\underline{AI-Powered Blog Platform}}}}~\href{https://github.com/DevS-2004/ai-blog-platform}{\raisebox{-0.1\height}\faExternalLink} $|$ 
+    \large{{MERN, Gemini API, ImageKit, Tailwind}}}{Jun 2025}\\
+    \resumeItemListStart
+      \resumeItem{An AI-integrated blog system enabling users to generate, post, and manage articles with ease.}
+      \resumeItem{Admin dashboard to post and manage blogs and comments.}
+      \resumeItem{AI-powered content generation using Gemini API.}
+    \resumeItemListEnd
+    \vspace{-13pt}
+
+  \resumeProjectHeading
+    {\href{https://ecommerce-client-navy-seven.vercel.app}{\textbf{\large{\underline{E-Commerce Website}}}}~\href{https://github.com/DevS-2004/E-Commerce-Website}{\raisebox{-0.1\height}\faExternalLink} $|$ 
+    \large{{MERN, Stripe, Razorpay, Tailwind}}}{Jan 2025 -- Mar 2025}\\
+    \resumeItemListStart
+      \resumeItem{A scalable and modern e-commerce platform with secure dual payment systems.}
+      \resumeItem{Cart, product filtering, dual payment gateways.}
+      \resumeItem{Admin panel for product management.}
+    \resumeItemListEnd
+    \vspace{-13pt}
+
+  \resumeProjectHeading
+    {\href{https://job-portal-new-client-navy.vercel.app}{\textbf{\large{\underline{Job Portal Web App}}}}~\href{https://github.com/DevS-2004/JOB-PORTAL}{\raisebox{-0.1\height}\faExternalLink} $|$ 
+    \large{{MERN, Clerk Auth, Sentry}}}{Aug 2024 -- Nov 2024}\\
+    \resumeItemListStart
+      \resumeItem{A full-featured job application platform with resume upload and recruiter dashboards.}
+      \resumeItem{Apply/upload resumes; recruiters post/manage jobs.}
+      \resumeItem{Includes secure dashboards and Sentry monitoring.}
+    \resumeItemListEnd
+    \vspace{-13pt}
+\resumeSubHeadingListEnd
+
+%------RELEVANT COURSEWORK-------
+\vspace{4pt} 
+\section{COURSEWORK / SKILLS}
+\begin{multicols}{4}
+  \begin{itemize}[itemsep=-2pt, parsep=5pt]
+    \item Data Structures \& Algorithms
+    \item Operating Systems
+    \item Network Security
+    \item Database Management System (DBMS)
+    \item OOPS Concept
+  \end{itemize}
+\end{multicols}
+\vspace*{2.0\multicolsep}
+
+%-----------TECHNICAL SKILLS-----------
+\section*{Technical Skills}
+\resumeSubHeadingListStart
+  \resumeItemListStart
+    \resumeItem{\textbf{Frontend:} HTML, CSS, JavaScript, React, Tailwind CSS}
+    \resumeItem{\textbf{Backend:} Node.js, Express.js, MongoDB, MySQL, Mongoose}
+    \resumeItem{\textbf{Languages:} C, C++, Java (DSA), Python}
+    \resumeItem{\textbf{Tools/Other:} REST APIs, Git/GitHub, Vercel, AI Integration, Engineering Graphics}
+  \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+
+
+%-----------EXPERIENCE-----------
+\section*{Experience}
+\resumeSubHeadingListStart
+  \resumeItemListStart
+    \resumeItem{Implemented responsive UIs using React and JavaScript for multiple projects such as Hangman and Quiz Master.}
+    \resumeItem{Led frontend development in over 2 collaborative group projects, focusing on UI/UX optimization.}
+    \resumeItem{Actively participated in code reviews and debugging sessions to support team productivity.}
+  \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+%-----------ACHIEVEMENTS-----------
+%-----------ACHIEVEMENTS-----------
+\section*{Achievements}
+\resumeSubHeadingListStart
+  \resumeItemListStart
+    \resumeItem{Solved 350+ DSA problems on LeetCode, enhancing algorithmic and problem-solving skills.}
+    \resumeItem{Completed and received certification for multiple full-stack projects, including job portals and e-commerce sites.}
+  \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+
+
+
+\end{document}
